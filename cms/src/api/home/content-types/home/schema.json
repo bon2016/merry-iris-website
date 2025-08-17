@@ -1,0 +1,62 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "Home"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "common.hero",
+      "repeatable": false
+    },
+    "overview_md": {
+      "type": "richtext"
+    },
+    "featured_portfolio_mode": {
+      "type": "enumeration",
+      "enum": [
+        "manual",
+        "latest"
+      ]
+    },
+    "featured_portfolios": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::portfolio-project.portfolio-project"
+    },
+    "featured_articles_mode": {
+      "type": "enumeration",
+      "enum": [
+        "manual",
+        "latest_by_channel"
+      ]
+    },
+    "featured_channel": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::blog-channel.blog-channel"
+    },
+    "featured_articles": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::article.article"
+    },
+    "cta_section": {
+      "type": "component",
+      "component": "common.cta-block",
+      "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "common.seo",
+      "repeatable": false
+    }
+  }
+}

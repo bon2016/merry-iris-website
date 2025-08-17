@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_common_bullets",
+  "info": {
+    "displayName": "Bullet"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

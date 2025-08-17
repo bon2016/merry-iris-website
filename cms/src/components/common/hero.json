@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_common_heroes",
+  "info": {
+    "displayName": "Hero"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "background_media": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "ctas": {
+      "type": "component",
+      "component": "common.cta",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

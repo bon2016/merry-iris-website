@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_section_images",
+  "info": {
+    "displayName": "Image"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "files",
+        "images"
+      ]
+    },
+    "capion": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

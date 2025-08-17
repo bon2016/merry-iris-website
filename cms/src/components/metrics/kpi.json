@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_metrics_kpis",
+  "info": {
+    "displayName": "KPI"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "context": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

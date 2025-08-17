@@ -1,0 +1,38 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "About"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "common.hero",
+      "repeatable": false
+    },
+    "body_md": {
+      "type": "richtext"
+    },
+    "cards": {
+      "type": "component",
+      "component": "section.card",
+      "repeatable": true
+    },
+    "cta_block": {
+      "type": "component",
+      "component": "common.cta-block",
+      "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "common.seo",
+      "repeatable": false
+    }
+  }
+}

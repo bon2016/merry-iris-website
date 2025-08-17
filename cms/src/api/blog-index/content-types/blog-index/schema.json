@@ -1,0 +1,28 @@
+{
+  "kind": "singleType",
+  "collectionName": "blog_indices",
+  "info": {
+    "singularName": "blog-index",
+    "pluralName": "blog-indices",
+    "displayName": "Blog Index"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "common.hero",
+      "repeatable": false
+    },
+    "lead_md": {
+      "type": "richtext"
+    },
+    "seo": {
+      "type": "component",
+      "component": "common.seo",
+      "repeatable": false
+    }
+  }
+}

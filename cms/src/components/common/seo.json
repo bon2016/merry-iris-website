@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_common_seos",
+  "info": {
+    "displayName": "Seo"
+  },
+  "options": {},
+  "attributes": {
+    "meta_title": {
+      "type": "string"
+    },
+    "meta_description": {
+      "type": "text"
+    },
+    "og_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "noindex": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "config": {}
+}

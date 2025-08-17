@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "project_team_members",
+  "info": {
+    "singularName": "project-team-member",
+    "pluralName": "project-team-members",
+    "displayName": "Project Team Member"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "project": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::portfolio-project.portfolio-project",
+      "required": true
+    },
+    "person": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::person.person",
+      "required": true
+    },
+    "role_title": {
+      "type": "string"
+    },
+    "responsibility": {
+      "type": "text"
+    },
+    "order": {
+      "type": "integer"
+    }
+  }
+}

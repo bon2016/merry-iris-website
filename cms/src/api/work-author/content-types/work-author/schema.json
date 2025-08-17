@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "work_authors",
+  "info": {
+    "singularName": "work-author",
+    "pluralName": "work-authors",
+    "displayName": "Work Author"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "work_story": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::work-story.work-story",
+      "required": true
+    },
+    "person": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::person.person",
+      "required": true
+    },
+    "role": {
+      "type": "enumeration",
+      "enum": [
+        "primary",
+        "contributor",
+        "editor"
+      ]
+    },
+    "order": {
+      "type": "integer"
+    }
+  }
+}

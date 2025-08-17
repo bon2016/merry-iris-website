@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "article_authors",
+  "info": {
+    "singularName": "article-author",
+    "pluralName": "article-authors",
+    "displayName": "Article Author"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "article": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::article.article",
+      "required": true
+    },
+    "person": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::person.person",
+      "required": true
+    },
+    "role": {
+      "type": "enumeration",
+      "enum": [
+        "primary",
+        "contributor",
+        "editor"
+      ]
+    },
+    "order": {
+      "type": "integer"
+    }
+  }
+}

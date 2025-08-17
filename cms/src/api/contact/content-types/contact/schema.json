@@ -1,0 +1,50 @@
+{
+  "kind": "singleType",
+  "collectionName": "contacts",
+  "info": {
+    "singularName": "contact",
+    "pluralName": "contacts",
+    "displayName": "Contact"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "common.hero",
+      "repeatable": false
+    },
+    "intro_md": {
+      "type": "richtext"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "address_md": {
+      "type": "richtext"
+    },
+    "social_links": {
+      "type": "component",
+      "component": "common.social-link",
+      "repeatable": true
+    },
+    "form_notice_md": {
+      "type": "richtext"
+    },
+    "privacy_link": {
+      "type": "component",
+      "component": "common.link-out",
+      "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "common.seo",
+      "repeatable": false
+    }
+  }
+}

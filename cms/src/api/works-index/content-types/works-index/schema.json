@@ -1,0 +1,28 @@
+{
+  "kind": "singleType",
+  "collectionName": "works_indices",
+  "info": {
+    "singularName": "works-index",
+    "pluralName": "works-indices",
+    "displayName": "Works Index"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "common.hero",
+      "repeatable": false
+    },
+    "lead_md": {
+      "type": "richtext"
+    },
+    "seo": {
+      "type": "component",
+      "component": "common.seo",
+      "repeatable": false
+    }
+  }
+}

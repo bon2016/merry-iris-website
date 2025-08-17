@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_section_cards",
+  "info": {
+    "displayName": "Card"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "summary_md": {
+      "type": "richtext"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "link": {
+      "type": "component",
+      "component": "common.link-out",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

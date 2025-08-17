@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_common_link_outs",
+  "info": {
+    "displayName": "Link out"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

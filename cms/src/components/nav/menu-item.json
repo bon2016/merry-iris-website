@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_nav_menu_items",
+  "info": {
+    "displayName": "Menu Item"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "string",
+      "required": true
+    },
+    "children": {
+      "type": "component",
+      "component": "nav.menu-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

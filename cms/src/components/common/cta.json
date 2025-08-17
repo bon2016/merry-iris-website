@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_common_ctas",
+  "info": {
+    "displayName": "CTA"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "string",
+      "required": true
+    },
+    "style": {
+      "type": "enumeration",
+      "enum": [
+        "primary",
+        "secondary",
+        "link"
+      ]
+    },
+    "tracking_id": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

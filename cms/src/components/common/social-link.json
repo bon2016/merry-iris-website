@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_common_social_links",
+  "info": {
+    "displayName": "Social link"
+  },
+  "options": {},
+  "attributes": {
+    "provider": {
+      "type": "enumeration",
+      "enum": [
+        "x",
+        "github",
+        "linkedin",
+        "facebook",
+        "instagram",
+        "youtube",
+        "other"
+      ]
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

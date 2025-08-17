@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_faq_items",
+  "info": {
+    "displayName": "FAQ Item"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "string",
+      "required": true
+    },
+    "answer_md": {
+      "type": "richtext",
+      "required": true
+    },
+    "category": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

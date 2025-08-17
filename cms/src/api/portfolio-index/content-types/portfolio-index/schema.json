@@ -1,0 +1,31 @@
+{
+  "kind": "singleType",
+  "collectionName": "portfolio_indices",
+  "info": {
+    "singularName": "portfolio-index",
+    "pluralName": "portfolio-indices",
+    "displayName": "Portfolio Index"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "common.hero",
+      "repeatable": false
+    },
+    "lead_md": {
+      "type": "richtext"
+    },
+    "default_filters": {
+      "type": "json"
+    },
+    "seo": {
+      "type": "component",
+      "component": "common.seo",
+      "repeatable": false
+    }
+  }
+}

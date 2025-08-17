@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_common_cta_blocks",
+  "info": {
+    "displayName": "CTA block"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "body_md": {
+      "type": "richtext"
+    },
+    "ctas": {
+      "type": "component",
+      "component": "common.cta",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

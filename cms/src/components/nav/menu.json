@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_nav_menus",
+  "info": {
+    "displayName": "Menu"
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "component",
+      "component": "nav.menu-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

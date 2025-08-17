@@ -1,0 +1,28 @@
+{
+  "kind": "singleType",
+  "collectionName": "services_indices",
+  "info": {
+    "singularName": "services-index",
+    "pluralName": "services-indices",
+    "displayName": "Services Index"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "common.hero",
+      "repeatable": false
+    },
+    "lead_md": {
+      "type": "richtext"
+    },
+    "seo": {
+      "type": "component",
+      "component": "common.seo",
+      "repeatable": false
+    }
+  }
+}

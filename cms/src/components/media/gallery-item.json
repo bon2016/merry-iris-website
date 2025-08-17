@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_media_gallery_items",
+  "info": {
+    "displayName": "Gallery Item"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "required": true
+    },
+    "caption": {
+      "type": "string"
+    },
+    "alt": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
